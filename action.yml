@@ -1,0 +1,13 @@
+name: Notebook Doctor
+description: Check a Python notebook for reproducibility problems
+inputs:
+  notebook:
+    description: Path to a notebook in the checked out repository
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        NOTEBOOK: ${{ inputs.notebook }}
+      run: python -I "$GITHUB_ACTION_PATH/action.py" "$NOTEBOOK"

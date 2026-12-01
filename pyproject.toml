@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notebookdoctor"
+version = "0.1.0"
+description = "Find reproducibility problems in Python notebooks"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[project.scripts]
+nbdoc = "nbdoc.cli:main"
+notebookdoctor = "nbdoc.cli:main"
+
+[tool.setuptools]
+packages = ["nbdoc"]
+
+[project.urls]
+Homepage = "https://uniqueoss.com"
+Repository = "https://github.com/Unique50101/notebookdoctor"
+Issues = "https://github.com/Unique50101/notebookdoctor/issues"

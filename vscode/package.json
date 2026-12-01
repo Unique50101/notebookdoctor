@@ -1,0 +1,1 @@
+{"name":"notebookdoctor","displayName":"Notebook Doctor","publisher":"uniqueoss","version":"0.1.0","engines":{"vscode":"^1.85.0"},"main":"./extension.js","activationEvents":["onCommand:nbdoc.check"],"capabilities":{"untrustedWorkspaces":{"supported":false}},"contributes":{"commands":[{"command":"nbdoc.check","title":"Notebook Doctor: Check Saved Notebook"}]}}
